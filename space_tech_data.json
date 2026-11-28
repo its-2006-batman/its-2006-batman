@@ -1,81 +1,75 @@
 {
   "spacex_launch": null,
   "nasa_apod": null,
-  "iss_position": {
-    "latitude": "10.83\u00b0S",
-    "longitude": "104.58\u00b0E",
-    "timestamp": "2026-11-28T14:42:27+00:00",
-    "velocity": "~27,600 km/h",
-    "altitude": "~408 km"
-  },
+  "iss_position": null,
   "tech_headlines": [
     {
-      "title": "Farewell",
-      "score": 451,
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "time": "2026-11-28T11:42:26"
-    },
-    {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "score": 198,
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "time": "2026-11-28T10:37:40"
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "score": 170,
+      "url": "https://tinysfo.com/",
+      "time": "2026-11-28T20:19:37"
     },
     {
       "title": "Audible removes download option for purchased audiobooks",
-      "score": 118,
+      "score": 954,
       "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
       "time": "2026-11-28T11:51:27"
     },
     {
-      "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
-      "score": 48,
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
-      "time": "2026-11-28T12:50:15"
+      "title": "PocketBase has moved off GitHub",
+      "score": 25,
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "time": "2026-11-28T22:12:15"
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "score": 53,
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "time": "2026-11-28T11:57:04"
+      "title": "Computer Disease (2020)",
+      "score": 172,
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "time": "2026-11-28T17:12:25"
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "score": 873,
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "time": "2026-11-28T10:37:40"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 312206,
+      "stars": 312450,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252834,
+      "stars": 252841,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 200532,
+      "stars": 200763,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196767,
+      "stars": 196765,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186603,
+      "stars": 186602,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-11-28T14:42:06.814539+00:00"
+  "last_updated": "2026-11-28T23:04:33.794894+00:00"
 }

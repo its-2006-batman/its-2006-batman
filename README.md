@@ -414,11 +414,11 @@ END TRANSMISSION
 ╔════════════════════════════════════════════════════════════════╗
 ║  🛰️  ISS TRACKING - REAL-TIME POSITION                        ║
 ╠════════════════════════════════════════════════════════════════╣
-║  📍 LATITUDE:  10.83°S                                       ║
-║  📍 LONGITUDE: 104.58°E                                      ║
-║  ⚡ VELOCITY:  ~27,600 km/h                                  ║
-║  🌍 ALTITUDE:  ~408 km                                       ║
-║  ⏰ UPDATE: 2026-11-28 14:42 UTC                   ║
+║  📍 LATITUDE:  N/A                                           ║
+║  📍 LONGITUDE: N/A                                           ║
+║  ⚡ VELOCITY:  N/A                                           ║
+║  🌍 ALTITUDE:  N/A                                           ║
+║  ⏰ UPDATE: 2026-11-28 23:04 UTC                   ║
 ╚════════════════════════════════════════════════════════════════╝
 
 ╔════════════════════════════════════════════════════════════════╗
@@ -440,12 +440,12 @@ END TRANSMISSION
 ```
 
 ### 💻 TOP TECH HEADLINES
-1. **Farewell** (451 ⭐)
-2. **Claude Code sabotage: preliminary benchmarking** (198 ⭐)
-3. **Audible removes download option for purchased audiobooks** (118 ⭐)
+1. **Show HN: I made a tiny live replica of SFO** (170 ⭐)
+2. **Audible removes download option for purchased audiobooks** (954 ⭐)
+3. **PocketBase has moved off GitHub** (25 ⭐)
 
 ### ⭐ TRENDING REPOS
-1. **affaan-m/ECC** (312206★)
-2. **react/react** (252834★)
-3. **DietrichGebert/ponytail** (200532★)
+1. **affaan-m/ECC** (312450★)
+2. **react/react** (252841★)
+3. **DietrichGebert/ponytail** (200763★)
 <!-- LIVE_DATA_END -->
