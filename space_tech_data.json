@@ -1,81 +1,87 @@
 {
   "spacex_launch": null,
-  "nasa_apod": null,
+  "nasa_apod": {
+    "title": "NASA Science",
+    "date": "2026-11-29",
+    "explanation": "Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the int...",
+    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
+    "media_type": "image"
+  },
   "iss_position": {
-    "latitude": "16.89\u00b0N",
-    "longitude": "127.82\u00b0W",
-    "timestamp": "2026-11-29T04:27:51+00:00",
+    "latitude": "19.51\u00b0N",
+    "longitude": "73.88\u00b0W",
+    "timestamp": "2026-11-29T14:42:47+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-      "score": 49,
-      "url": "https://www.attentionshoppers.net/",
-      "time": "2026-11-29T02:24:23"
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "score": 267,
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "time": "2026-11-29T10:46:31"
     },
     {
-      "title": "PocketBase has moved off GitHub",
-      "score": 246,
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "time": "2026-11-28T22:12:15"
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "score": 45,
+      "url": "https://pequalnp.com/pnp",
+      "time": "2026-11-29T13:43:04"
     },
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "score": 1211,
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "time": "2026-11-28T11:51:27"
+      "title": "Disk Utility needs loving care and attention",
+      "score": 53,
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "time": "2026-11-28T14:37:45"
     },
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "score": 356,
-      "url": "https://tinysfo.com/",
-      "time": "2026-11-28T20:19:37"
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "score": 47,
+      "url": "https://github.com/abedegno/borland-reborn",
+      "time": "2026-11-29T12:51:39"
     },
     {
-      "title": "Optimizing Rustc's next trait solver",
-      "score": 26,
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "time": "2026-11-25T13:23:58"
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "score": 150,
+      "url": "https://arxiv.org/abs/2609.37693",
+      "time": "2026-11-29T06:58:25"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 312570,
+      "stars": 312781,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252892,
+      "stars": 252932,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 200908,
+      "stars": 201188,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196767,
+      "stars": 196769,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186610,
+      "stars": 186612,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-11-29T04:27:41.098187+00:00"
+  "last_updated": "2026-11-29T14:42:36.949957+00:00"
 }
