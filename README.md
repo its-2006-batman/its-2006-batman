@@ -414,11 +414,11 @@ END TRANSMISSION
 ╔════════════════════════════════════════════════════════════════╗
 ║  🛰️  ISS TRACKING - REAL-TIME POSITION                        ║
 ╠════════════════════════════════════════════════════════════════╣
-║  📍 LATITUDE:  N/A                                           ║
-║  📍 LONGITUDE: N/A                                           ║
-║  ⚡ VELOCITY:  N/A                                           ║
-║  🌍 ALTITUDE:  N/A                                           ║
-║  ⏰ UPDATE: 2026-11-28 23:04 UTC                   ║
+║  📍 LATITUDE:  16.89°N                                       ║
+║  📍 LONGITUDE: 127.82°W                                      ║
+║  ⚡ VELOCITY:  ~27,600 km/h                                  ║
+║  🌍 ALTITUDE:  ~408 km                                       ║
+║  ⏰ UPDATE: 2026-11-29 04:27 UTC                   ║
 ╚════════════════════════════════════════════════════════════════╝
 
 ╔════════════════════════════════════════════════════════════════╗
@@ -440,12 +440,12 @@ END TRANSMISSION
 ```
 
 ### 💻 TOP TECH HEADLINES
-1. **Show HN: I made a tiny live replica of SFO** (170 ⭐)
-2. **Audible removes download option for purchased audiobooks** (954 ⭐)
-3. **PocketBase has moved off GitHub** (25 ⭐)
+1. **Attention Kmart shoppers – music played over the store PA** (49 ⭐)
+2. **PocketBase has moved off GitHub** (246 ⭐)
+3. **Audible removes download option for purchased audiobooks** (1211 ⭐)
 
 ### ⭐ TRENDING REPOS
-1. **affaan-m/ECC** (312450★)
-2. **react/react** (252841★)
-3. **DietrichGebert/ponytail** (200763★)
+1. **affaan-m/ECC** (312570★)
+2. **react/react** (252892★)
+3. **DietrichGebert/ponytail** (200908★)
 <!-- LIVE_DATA_END -->
