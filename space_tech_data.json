@@ -2,63 +2,63 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "51.17\u00b0S",
-    "longitude": "36.27\u00b0E",
-    "timestamp": "2026-11-29T23:27:50+00:00",
+    "latitude": "48.88\u00b0N",
+    "longitude": "167.26\u00b0E",
+    "timestamp": "2026-11-30T04:58:08+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "score": 179,
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "time": "2026-11-29T21:46:02"
+      "title": "Sudoku's Hidden Rule",
+      "score": 31,
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "time": "2026-11-30T03:49:48"
     },
     {
-      "title": "Why I can't sell you a \u20ac1 email inbox",
-      "score": 578,
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "time": "2026-11-29T18:35:02"
+      "title": "Claude and I found a dwarf planet candidate",
+      "score": 227,
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "time": "2026-11-29T23:39:37"
     },
     {
-      "title": "Banned from Google?",
-      "score": 23,
-      "url": "https://bannedfromgoogle.com/",
-      "time": "2026-11-29T23:02:27"
+      "title": "Post-Quantum Encryption Adoption",
+      "score": 162,
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "time": "2026-11-29T23:31:48"
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "score": 330,
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "time": "2026-11-29T19:54:02"
     },
     {
       "title": "If you want failover to work well, use it often",
-      "score": 244,
+      "score": 339,
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "time": "2026-11-29T17:02:54"
-    },
-    {
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "score": 177,
-      "url": "https://arxiv.org/abs/2611.27425",
-      "time": "2026-11-29T17:12:02"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 312977,
+      "stars": 313109,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252948,
+      "stars": 252954,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 201433,
+      "stars": 201598,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
@@ -72,10 +72,10 @@
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186613,
+      "stars": 186616,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-11-29T23:27:40.023361+00:00"
+  "last_updated": "2026-11-30T04:57:57.723468+00:00"
 }
