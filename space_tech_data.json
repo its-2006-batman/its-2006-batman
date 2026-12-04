@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "51.51\u00b0N",
-    "longitude": "56.41\u00b0E",
-    "timestamp": "2026-12-04T09:22:12+00:00",
+    "latitude": "40.54\u00b0N",
+    "longitude": "158.38\u00b0W",
+    "timestamp": "2026-12-04T20:01:47+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "Intellectual Debt After Generative AI",
-      "score": 112,
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "time": "2026-12-04T07:24:44"
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "score": 480,
+      "url": "https://an.dywa.ng/ecc.html",
+      "time": "2026-12-04T16:00:11"
     },
     {
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "score": 208,
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "time": "2026-12-04T05:16:56"
+      "title": "Claude still falls for old jailbreak exploits",
+      "score": 133,
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "time": "2026-12-04T18:03:19"
     },
     {
-      "title": "Future of Software Is Open Source",
-      "score": 58,
-      "url": "https://bexx.io/post/future-of-software-is-open-source/",
-      "time": "2026-12-04T06:34:56"
+      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "score": 93,
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "time": "2026-12-04T17:56:12"
     },
     {
-      "title": "I quit big tech to build with AI",
-      "score": 567,
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "time": "2026-12-04T00:55:48"
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "score": 221,
+      "url": "https://cleanyour.tv",
+      "time": "2026-12-04T15:44:29"
     },
     {
-      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-      "score": 87,
-      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "time": "2026-12-04T04:17:06"
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "score": 64,
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "time": "2026-12-04T18:12:51"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 316167,
+      "stars": 316505,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252724,
+      "stars": 252730,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 204508,
+      "stars": 204801,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196758,
+      "stars": 196760,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186647,
+      "stars": 186651,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-04T09:21:59.409256+00:00"
+  "last_updated": "2026-12-04T20:01:27.143576+00:00"
 }
