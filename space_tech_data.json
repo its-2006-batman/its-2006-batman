@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "0.10\u00b0S",
-    "longitude": "21.18\u00b0E",
-    "timestamp": "2026-12-05T05:03:42+00:00",
+    "latitude": "40.66\u00b0N",
+    "longitude": "8.88\u00b0E",
+    "timestamp": "2026-12-05T14:51:54+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
+      "title": "Attention Costs $100k",
+      "score": 502,
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "time": "2026-12-05T10:41:53"
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "score": 56,
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "time": "2026-12-05T12:51:07"
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "score": 457,
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "time": "2026-12-05T06:44:19"
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "score": 268,
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "time": "2026-12-05T08:00:58"
+    },
+    {
       "title": "My OpenAI Dot made a discovery without me asking",
-      "score": 357,
+      "score": 710,
       "url": "https://echo.ls/dots-cwc/",
       "time": "2026-12-05T00:32:42"
-    },
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "score": 127,
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "time": "2026-12-05T01:56:13"
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "score": 826,
-      "url": "https://an.dywa.ng/ecc.html",
-      "time": "2026-12-04T16:00:11"
-    },
-    {
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "score": 66,
-      "url": "https://tinybrowser.ericc.ch/",
-      "time": "2026-12-05T01:48:41"
-    },
-    {
-      "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-      "score": 185,
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "time": "2026-12-04T22:28:51"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 316665,
+      "stars": 316878,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252411,
+      "stars": 252421,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 204961,
+      "stars": 205203,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196752,
+      "stars": 196755,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186656,
+      "stars": 186661,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-05T05:03:22.500153+00:00"
+  "last_updated": "2026-12-05T14:51:41.741786+00:00"
 }
