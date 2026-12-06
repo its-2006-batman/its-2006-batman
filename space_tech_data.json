@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "44.69\u00b0N",
-    "longitude": "148.57\u00b0E",
-    "timestamp": "2026-12-06T04:44:30+00:00",
+    "latitude": "36.78\u00b0S",
+    "longitude": "170.24\u00b0W",
+    "timestamp": "2026-12-06T14:50:52+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "Owls in Towels",
-      "score": 343,
-      "url": "https://owlsintowels.org/",
-      "time": "2026-12-04T14:55:21"
+      "title": "LLM UI Smells and How to Avoid Them",
+      "score": 75,
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "time": "2026-12-06T13:36:11"
+    },
+    {
+      "title": "Local models are good enough now",
+      "score": 70,
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "time": "2026-12-06T12:32:50"
+    },
+    {
+      "title": "How Hot Are Mitochondria?",
+      "score": 105,
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "time": "2026-12-01T15:58:51"
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "score": 290,
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "time": "2026-12-06T05:37:18"
     },
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "score": 990,
+      "score": 1168,
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "time": "2026-12-05T17:22:31"
-    },
-    {
-      "title": "The bitter lesson for agent memory",
-      "score": 181,
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "time": "2026-12-06T00:06:28"
-    },
-    {
-      "title": "Open Music Theory",
-      "score": 62,
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "time": "2026-12-06T02:03:12"
-    },
-    {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "score": 15,
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "time": "2026-12-06T04:03:56"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 317224,
+      "stars": 317451,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252444,
+      "stars": 252459,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 205509,
+      "stars": 205742,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196755,
+      "stars": 196754,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186661,
+      "stars": 186668,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-06T04:44:16.696653+00:00"
+  "last_updated": "2026-12-06T14:50:31.824734+00:00"
 }
