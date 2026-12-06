@@ -414,11 +414,11 @@ END TRANSMISSION
 ╔════════════════════════════════════════════════════════════════╗
 ║  🛰️  ISS TRACKING - REAL-TIME POSITION                        ║
 ╠════════════════════════════════════════════════════════════════╣
-║  📍 LATITUDE:  36.78°S                                       ║
-║  📍 LONGITUDE: 170.24°W                                      ║
+║  📍 LATITUDE:  28.99°S                                       ║
+║  📍 LONGITUDE: 63.24°W                                       ║
 ║  ⚡ VELOCITY:  ~27,600 km/h                                  ║
 ║  🌍 ALTITUDE:  ~408 km                                       ║
-║  ⏰ UPDATE: 2026-12-06 14:50 UTC                   ║
+║  ⏰ UPDATE: 2026-12-06 23:43 UTC                   ║
 ╚════════════════════════════════════════════════════════════════╝
 
 ╔════════════════════════════════════════════════════════════════╗
@@ -440,12 +440,12 @@ END TRANSMISSION
 ```
 
 ### 💻 TOP TECH HEADLINES
-1. **LLM UI Smells and How to Avoid Them** (75 ⭐)
-2. **Local models are good enough now** (70 ⭐)
-3. **How Hot Are Mitochondria?** (105 ⭐)
+1. **Making open-source models reliable research assistants for m...** (725 ⭐)
+2. **Show HN: German Enigma Machine Walkthrough** (56 ⭐)
+3. **Cracking the cryptogram in a Zürich law firm's window** (374 ⭐)
 
 ### ⭐ TRENDING REPOS
-1. **affaan-m/ECC** (317451★)
-2. **react/react** (252459★)
-3. **DietrichGebert/ponytail** (205742★)
+1. **affaan-m/ECC** (317697★)
+2. **react/react** (252476★)
+3. **DietrichGebert/ponytail** (205936★)
 <!-- LIVE_DATA_END -->
