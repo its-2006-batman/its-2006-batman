@@ -414,11 +414,11 @@ END TRANSMISSION
 ╔════════════════════════════════════════════════════════════════╗
 ║  🛰️  ISS TRACKING - REAL-TIME POSITION                        ║
 ╠════════════════════════════════════════════════════════════════╣
-║  📍 LATITUDE:  49.47°N                                       ║
-║  📍 LONGITUDE: 52.69°E                                       ║
+║  📍 LATITUDE:  11.50°S                                       ║
+║  📍 LONGITUDE: 92.92°W                                       ║
 ║  ⚡ VELOCITY:  ~27,600 km/h                                  ║
 ║  🌍 ALTITUDE:  ~408 km                                       ║
-║  ⏰ UPDATE: 2026-12-11 05:06 UTC                   ║
+║  ⏰ UPDATE: 2026-12-11 22:37 UTC                   ║
 ╚════════════════════════════════════════════════════════════════╝
 
 ╔════════════════════════════════════════════════════════════════╗
@@ -440,12 +440,12 @@ END TRANSMISSION
 ```
 
 ### 💻 TOP TECH HEADLINES
-1. **GitLab pushes a prompt injection to every instance** (514 ⭐)
-2. **Pretraining Data Can Play a Large Role in Misalignment** (99 ⭐)
-3. **US govt and frontier AI labs plotting to quickly kill off op...** (231 ⭐)
+1. **GPT-6.3 Astra** (835 ⭐)
+2. **MSNightmare, researcher who disclosed 14 Windows zero days, ...** (360 ⭐)
+3. **Portable Markdown – A PDF Alternative** (41 ⭐)
 
 ### ⭐ TRENDING REPOS
-1. **affaan-m/ECC** (320964★)
-2. **react/react** (252516★)
-3. **DietrichGebert/ponytail** (208626★)
+1. **affaan-m/ECC** (321333★)
+2. **react/react** (252539★)
+3. **DietrichGebert/ponytail** (209315★)
 <!-- LIVE_DATA_END -->
