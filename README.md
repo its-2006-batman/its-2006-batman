@@ -414,11 +414,11 @@ END TRANSMISSION
 ╔════════════════════════════════════════════════════════════════╗
 ║  🛰️  ISS TRACKING - REAL-TIME POSITION                        ║
 ╠════════════════════════════════════════════════════════════════╣
-║  📍 LATITUDE:  29.67°N                                       ║
-║  📍 LONGITUDE: 86.80°W                                       ║
+║  📍 LATITUDE:  49.47°N                                       ║
+║  📍 LONGITUDE: 52.69°E                                       ║
 ║  ⚡ VELOCITY:  ~27,600 km/h                                  ║
 ║  🌍 ALTITUDE:  ~408 km                                       ║
-║  ⏰ UPDATE: 2026-12-10 11:57 UTC                   ║
+║  ⏰ UPDATE: 2026-12-11 05:06 UTC                   ║
 ╚════════════════════════════════════════════════════════════════╝
 
 ╔════════════════════════════════════════════════════════════════╗
@@ -440,12 +440,12 @@ END TRANSMISSION
 ```
 
 ### 💻 TOP TECH HEADLINES
-1. **Danish nonprofit Facebook alternative passed its two-year us...** (86 ⭐)
-2. **Cloudflare's forced withdrawal of 1.1.1.1 from Belgium** (281 ⭐)
-3. **Run iOS 27 as an App on Android** (325 ⭐)
+1. **GitLab pushes a prompt injection to every instance** (514 ⭐)
+2. **Pretraining Data Can Play a Large Role in Misalignment** (99 ⭐)
+3. **US govt and frontier AI labs plotting to quickly kill off op...** (231 ⭐)
 
 ### ⭐ TRENDING REPOS
-1. **affaan-m/ECC** (320566★)
-2. **react/react** (252505★)
-3. **DietrichGebert/ponytail** (208208★)
+1. **affaan-m/ECC** (320964★)
+2. **react/react** (252516★)
+3. **DietrichGebert/ponytail** (208626★)
 <!-- LIVE_DATA_END -->

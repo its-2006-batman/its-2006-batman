@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "29.67\u00b0N",
-    "longitude": "86.80\u00b0W",
-    "timestamp": "2026-12-10T11:57:14+00:00",
+    "latitude": "49.47\u00b0N",
+    "longitude": "52.69\u00b0E",
+    "timestamp": "2026-12-11T05:06:37+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "score": 86,
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "time": "2026-12-10T11:14:54"
+      "title": "GitLab pushes a prompt injection to every instance",
+      "score": 514,
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "time": "2026-12-10T20:13:06"
     },
     {
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "score": 281,
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "time": "2026-12-10T10:10:33"
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "score": 99,
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "time": "2026-12-11T01:42:06"
     },
     {
-      "title": "Run iOS 27 as an App on Android",
-      "score": 325,
-      "url": "https://github.com/tiann/iDroid",
-      "time": "2026-12-10T04:39:10"
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "score": 231,
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "time": "2026-12-11T02:39:54"
     },
     {
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "score": 1138,
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "time": "2026-12-09T18:16:47"
+      "title": "Bring back netbooks please",
+      "score": 276,
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "time": "2026-12-10T20:48:43"
     },
     {
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "score": 110,
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "time": "2026-12-09T01:34:33"
+      "title": "Evangelion UI",
+      "score": 452,
+      "url": "https://www.ff.bio/ui/evangelion",
+      "time": "2026-12-10T18:28:53"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 320566,
+      "stars": 320964,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252505,
+      "stars": 252516,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 208208,
+      "stars": 208626,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196765,
+      "stars": 196759,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186694,
+      "stars": 186695,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-10T11:56:54.356230+00:00"
+  "last_updated": "2026-12-11T05:06:16.559996+00:00"
 }
