@@ -2,70 +2,70 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "11.50\u00b0S",
-    "longitude": "92.92\u00b0W",
-    "timestamp": "2026-12-11T22:37:06+00:00",
+    "latitude": "51.01\u00b0S",
+    "longitude": "142.13\u00b0E",
+    "timestamp": "2026-12-12T12:52:56+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "score": 233,
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "time": "2026-12-12T06:09:21"
+    },
+    {
       "title": "GPT-6.3 Astra",
-      "score": 835,
+      "score": 1522,
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "time": "2026-12-11T18:57:48"
     },
     {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "score": 360,
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "time": "2026-12-11T18:09:45"
+      "title": "Notes on the TRACE Act",
+      "score": 173,
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "time": "2026-12-12T05:16:54"
     },
     {
-      "title": "Portable Markdown \u2013 A PDF Alternative",
-      "score": 41,
-      "url": "https://portablemarkdown.com",
-      "time": "2026-12-11T21:32:56"
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "score": 27,
+      "url": "https://github.com/plainprince/pwb",
+      "time": "2026-12-12T10:35:10"
     },
     {
-      "title": "Jank is being renamed to ClojureNative",
-      "score": 205,
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "time": "2026-12-11T18:53:40"
-    },
-    {
-      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
-      "score": 36,
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "time": "2026-12-11T21:12:51"
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "score": 31,
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "time": "2026-12-12T10:14:16"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 321333,
+      "stars": 321573,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252539,
+      "stars": 252549,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 209315,
+      "stars": 209982,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196759,
+      "stars": 196765,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
@@ -77,5 +77,5 @@
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-11T22:36:54.461526+00:00"
+  "last_updated": "2026-12-12T12:52:28.912958+00:00"
 }
