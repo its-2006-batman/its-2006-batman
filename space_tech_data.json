@@ -4,72 +4,72 @@
   "iss_position": null,
   "tech_headlines": [
     {
-      "title": "Memory safe C and C++, checked at compile time",
-      "score": 50,
-      "url": "https://safe-c-project.github.io/",
-      "time": "2026-12-13T05:21:47"
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "score": 117,
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "time": "2026-12-14T00:31:21"
     },
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "score": 470,
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "time": "2026-12-12T21:44:48"
+      "title": "Young viewers are rapidly losing interest in AI-made content",
+      "score": 41,
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "time": "2026-12-14T01:37:28"
     },
     {
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "score": 313,
-      "url": "https://math.mit.edu/~drew/erh/",
-      "time": "2026-12-12T22:48:46"
+      "title": "Why I Am Leaving Canonical",
+      "score": 170,
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "time": "2026-12-13T23:31:19"
     },
     {
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "score": 47,
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "time": "2026-12-13T04:34:55"
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "score": 388,
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "time": "2026-12-13T19:39:58"
     },
     {
-      "title": "The abc conjecture [pdf]",
-      "score": 537,
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "time": "2026-12-12T18:11:14"
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "score": 174,
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "time": "2026-12-13T19:58:37"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 321988,
+      "stars": 322487,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 252566,
+      "stars": 252570,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 210910,
+      "stars": 212134,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196766,
+      "stars": 196762,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186696,
+      "stars": 186693,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-13T07:10:15.975311+00:00"
+  "last_updated": "2026-12-14T02:51:12.325410+00:00"
 }
