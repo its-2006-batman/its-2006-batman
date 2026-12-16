@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "31.24\u00b0S",
-    "longitude": "121.35\u00b0W",
-    "timestamp": "2026-12-16T08:14:00+00:00",
+    "latitude": "39.46\u00b0S",
+    "longitude": "39.01\u00b0E",
+    "timestamp": "2026-12-16T20:32:27+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "I don't want to brag but I solved cell phones in the classroom",
-      "score": 239,
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "time": "2026-12-16T04:54:00"
+      "title": "The End of Anna's Archive",
+      "score": 821,
+      "url": "https://annas-archive.gl/",
+      "time": "2026-12-16T18:58:40"
     },
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "score": 575,
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "time": "2026-12-16T00:26:59"
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "score": 84,
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "time": "2026-12-16T19:19:40"
     },
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "score": 2107,
-      "url": "https://github.com/lostfnm/hotd0g",
-      "time": "2026-12-15T16:03:32"
+      "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+      "score": 48,
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "time": "2026-12-16T19:15:05"
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "score": 173,
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "time": "2026-12-16T03:26:39"
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "score": 71,
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "time": "2026-12-16T18:45:47"
     },
     {
-      "title": "OpenPilot 1.0",
-      "score": 814,
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "time": "2026-12-15T19:14:36"
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "score": 336,
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "time": "2026-12-16T14:29:14"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 323670,
+      "stars": 323891,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251420,
+      "stars": 251438,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 214199,
+      "stars": 214620,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196767,
+      "stars": 196775,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186700,
+      "stars": 186701,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-16T08:13:42.519223+00:00"
+  "last_updated": "2026-12-16T20:32:05.084115+00:00"
 }
