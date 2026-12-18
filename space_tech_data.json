@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "30.03\u00b0S",
-    "longitude": "178.65\u00b0W",
-    "timestamp": "2026-12-18T03:04:33+00:00",
+    "latitude": "50.37\u00b0N",
+    "longitude": "85.04\u00b0W",
+    "timestamp": "2026-12-18T11:44:45+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
+      "title": "The Hacker News community in your city",
+      "score": 472,
+      "url": "https://meet.hn",
+      "time": "2026-12-18T04:55:30"
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "score": 10,
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "time": "2026-12-18T11:30:32"
+    },
+    {
+      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "score": 305,
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "time": "2026-12-18T05:40:48"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "score": 88,
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "time": "2026-12-18T08:44:07"
+    },
+    {
       "title": "Mistral 5 Nano and Flash",
-      "score": 1037,
+      "score": 1427,
       "url": "https://mistral.ai/news/mistral-5/",
       "time": "2026-12-17T18:33:57"
-    },
-    {
-      "title": "Bill C-22's passage is a generational mistake",
-      "score": 1311,
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "time": "2026-12-17T14:24:52"
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "score": 291,
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "time": "2026-12-17T20:44:55"
-    },
-    {
-      "title": "Mathocalypse Tracker",
-      "score": 69,
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "time": "2026-12-18T00:33:39"
-    },
-    {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "score": 64,
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "time": "2026-12-17T06:42:36"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 324411,
+      "stars": 324531,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251487,
+      "stars": 251501,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 215489,
+      "stars": 215753,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196774,
+      "stars": 196782,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186709,
+      "stars": 186710,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-18T03:04:21.393540+00:00"
+  "last_updated": "2026-12-18T11:44:25.211147+00:00"
 }
