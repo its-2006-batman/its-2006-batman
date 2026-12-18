@@ -2,70 +2,70 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "19.73\u00b0N",
-    "longitude": "73.98\u00b0E",
-    "timestamp": "2026-12-17T21:36:28+00:00",
+    "latitude": "30.03\u00b0S",
+    "longitude": "178.65\u00b0W",
+    "timestamp": "2026-12-18T03:04:33+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
       "title": "Mistral 5 Nano and Flash",
-      "score": 545,
+      "score": 1037,
       "url": "https://mistral.ai/news/mistral-5/",
       "time": "2026-12-17T18:33:57"
     },
     {
       "title": "Bill C-22's passage is a generational mistake",
-      "score": 1060,
+      "score": 1311,
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "time": "2026-12-17T14:24:52"
     },
     {
-      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "score": 64,
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "score": 291,
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "time": "2026-12-17T20:44:55"
     },
     {
-      "title": "Google Search now forcing login after 30 results",
-      "score": 156,
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "time": "2026-12-17T00:17:40"
+      "title": "Mathocalypse Tracker",
+      "score": 69,
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "time": "2026-12-18T00:33:39"
     },
     {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "score": 702,
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "time": "2026-12-17T15:01:06"
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "score": 64,
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "time": "2026-12-17T06:42:36"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 324324,
+      "stars": 324411,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251472,
+      "stars": 251487,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 215346,
+      "stars": 215489,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196772,
+      "stars": 196774,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
@@ -77,5 +77,5 @@
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-17T21:36:16.160818+00:00"
+  "last_updated": "2026-12-18T03:04:21.393540+00:00"
 }
