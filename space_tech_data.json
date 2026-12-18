@@ -1,71 +1,65 @@
 {
   "spacex_launch": null,
   "nasa_apod": null,
-  "iss_position": {
-    "latitude": "39.48\u00b0S",
-    "longitude": "18.17\u00b0W",
-    "timestamp": "2026-12-18T17:02:45+00:00",
-    "velocity": "~27,600 km/h",
-    "altitude": "~408 km"
-  },
+  "iss_position": null,
   "tech_headlines": [
     {
-      "title": "Gemini Helium",
-      "score": 114,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "time": "2026-12-18T16:33:12"
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "score": 583,
+      "url": "https://project-elyx.github.io/ATor/",
+      "time": "2026-12-18T18:06:01"
     },
     {
-      "title": "Long Live Anna's Archive",
-      "score": 607,
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "time": "2026-12-18T13:33:32"
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "score": 63,
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "time": "2026-12-18T19:57:18"
+    },
+    {
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "score": 114,
+      "url": "https://github.com/emberian/swarmholler",
+      "time": "2026-12-18T18:04:36"
+    },
+    {
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "score": 15,
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "time": "2026-12-18T20:56:56"
     },
     {
       "title": "GPT\u2011Live\u20111.2 with full-duplex video",
-      "score": 138,
+      "score": 332,
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "time": "2026-12-18T16:04:39"
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "score": 118,
-      "url": "https://github.com/anthropics/rattle",
-      "time": "2026-12-18T16:15:01"
-    },
-    {
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "score": 181,
-      "url": "https://chalmovsky.com/posts/contabo",
-      "time": "2026-12-18T14:10:45"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 324640,
+      "stars": 324694,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251515,
+      "stars": 251523,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 215897,
+      "stars": 215979,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196783,
+      "stars": 196784,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
@@ -77,5 +71,5 @@
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-18T17:02:30.867802+00:00"
+  "last_updated": "2026-12-18T21:24:18.734652+00:00"
 }
