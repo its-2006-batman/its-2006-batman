@@ -2,63 +2,63 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "26.78\u00b0N",
-    "longitude": "0.60\u00b0E",
-    "timestamp": "2026-12-19T11:12:21+00:00",
+    "latitude": "39.01\u00b0S",
+    "longitude": "12.38\u00b0W",
+    "timestamp": "2026-12-19T16:13:16+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "score": 1202,
-      "url": "https://project-elyx.github.io/ATor/",
-      "time": "2026-12-18T18:06:01"
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "score": 103,
+      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "time": "2026-12-17T00:35:08"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "score": 354,
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "time": "2026-12-19T14:06:24"
+    },
+    {
+      "title": "The Wastefulness of Tech",
+      "score": 230,
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "time": "2026-12-19T13:30:02"
     },
     {
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "score": 97,
+      "score": 675,
       "url": "https://news.ycombinator.com/item?id=50962809",
       "time": "2026-12-19T08:04:59"
     },
     {
-      "title": "Muse Glimmer 1.5",
-      "score": 567,
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "time": "2026-12-18T21:24:54"
-    },
-    {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "score": 265,
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "time": "2026-12-19T01:31:44"
-    },
-    {
-      "title": "The Missing IBM Slides",
-      "score": 59,
-      "url": "https://mylesmarino.com/posts/ibm",
-      "time": "2026-12-16T14:06:04"
+      "title": "Lisperati 1000 DIY handheld computer",
+      "score": 31,
+      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "time": "2026-12-18T15:05:23"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 324869,
+      "stars": 324966,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251507,
+      "stars": 251521,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 216283,
+      "stars": 216426,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
@@ -72,10 +72,10 @@
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186713,
+      "stars": 186717,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-19T11:11:58.799924+00:00"
+  "last_updated": "2026-12-19T16:12:55.436571+00:00"
 }
