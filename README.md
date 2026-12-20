@@ -414,11 +414,11 @@ END TRANSMISSION
 ╔════════════════════════════════════════════════════════════════╗
 ║  🛰️  ISS TRACKING - REAL-TIME POSITION                        ║
 ╠════════════════════════════════════════════════════════════════╣
-║  📍 LATITUDE:  9.75°S                                        ║
-║  📍 LONGITUDE: 112.48°W                                      ║
-║  ⚡ VELOCITY:  ~27,600 km/h                                  ║
-║  🌍 ALTITUDE:  ~408 km                                       ║
-║  ⏰ UPDATE: 2026-12-19 20:40 UTC                   ║
+║  📍 LATITUDE:  N/A                                           ║
+║  📍 LONGITUDE: N/A                                           ║
+║  ⚡ VELOCITY:  N/A                                           ║
+║  🌍 ALTITUDE:  N/A                                           ║
+║  ⏰ UPDATE: 2026-12-20 02:44 UTC                   ║
 ╚════════════════════════════════════════════════════════════════╝
 
 ╔════════════════════════════════════════════════════════════════╗
@@ -440,12 +440,12 @@ END TRANSMISSION
 ```
 
 ### 💻 TOP TECH HEADLINES
-1. **Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" ...** (422 ⭐)
-2. **Brilliant Computer Chip Diné Weaving** (71 ⭐)
-3. **MIT + NO CLAUDE License (MITNC-1.0)** (1242 ⭐)
+1. **Don't pay Claude API rates** (464 ⭐)
+2. **Claudnt: A chatbot that refuses every request** (45 ⭐)
+3. **Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” ...** (1145 ⭐)
 
 ### ⭐ TRENDING REPOS
-1. **affaan-m/ECC** (325072★)
-2. **react/react** (251532★)
-3. **DietrichGebert/ponytail** (216557★)
+1. **affaan-m/ECC** (325190★)
+2. **react/react** (251539★)
+3. **DietrichGebert/ponytail** (216694★)
 <!-- LIVE_DATA_END -->

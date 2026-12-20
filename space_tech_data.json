@@ -1,71 +1,65 @@
 {
   "spacex_launch": null,
   "nasa_apod": null,
-  "iss_position": {
-    "latitude": "9.75\u00b0S",
-    "longitude": "112.48\u00b0W",
-    "timestamp": "2026-12-19T20:40:52+00:00",
-    "velocity": "~27,600 km/h",
-    "altitude": "~408 km"
-  },
+  "iss_position": null,
   "tech_headlines": [
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "score": 422,
+      "title": "Don't pay Claude API rates",
+      "score": 464,
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "time": "2026-12-19T22:47:07"
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "score": 45,
+      "url": "https://www.daniellitt.com/research-preview/",
+      "time": "2026-12-20T02:16:33"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+      "score": 1145,
       "url": "https://news.ycombinator.com/item?id=50968353",
       "time": "2026-12-19T18:29:30"
     },
     {
-      "title": "Brilliant Computer Chip Din\u00e9 Weaving",
-      "score": 71,
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "time": "2026-12-19T17:58:06"
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "score": 64,
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "time": "2026-12-20T00:59:15"
     },
     {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "score": 1242,
-      "url": "https://github.com/the-shop/mitnc",
-      "time": "2026-12-19T16:14:51"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "score": 1415,
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "time": "2026-12-19T14:06:24"
-    },
-    {
-      "title": "The Law of Leaky Abstractions (2002)",
-      "score": 45,
-      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
-      "time": "2026-12-15T18:30:12"
+      "title": "What code looks like when you're blind",
+      "score": 231,
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "time": "2026-12-19T14:10:05"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 325072,
+      "stars": 325190,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251532,
+      "stars": 251539,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 216557,
+      "stars": 216694,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196762,
+      "stars": 196763,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
@@ -77,5 +71,5 @@
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-19T20:40:41.904735+00:00"
+  "last_updated": "2026-12-20T02:44:33.858875+00:00"
 }
