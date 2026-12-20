@@ -414,11 +414,11 @@ END TRANSMISSION
 ╔════════════════════════════════════════════════════════════════╗
 ║  🛰️  ISS TRACKING - REAL-TIME POSITION                        ║
 ╠════════════════════════════════════════════════════════════════╣
-║  📍 LATITUDE:  N/A                                           ║
-║  📍 LONGITUDE: N/A                                           ║
-║  ⚡ VELOCITY:  N/A                                           ║
-║  🌍 ALTITUDE:  N/A                                           ║
-║  ⏰ UPDATE: 2026-12-20 02:44 UTC                   ║
+║  📍 LATITUDE:  7.31°N                                        ║
+║  📍 LONGITUDE: 158.13°W                                      ║
+║  ⚡ VELOCITY:  ~27,600 km/h                                  ║
+║  🌍 ALTITUDE:  ~408 km                                       ║
+║  ⏰ UPDATE: 2026-12-20 11:20 UTC                   ║
 ╚════════════════════════════════════════════════════════════════╝
 
 ╔════════════════════════════════════════════════════════════════╗
@@ -440,12 +440,12 @@ END TRANSMISSION
 ```
 
 ### 💻 TOP TECH HEADLINES
-1. **Don't pay Claude API rates** (464 ⭐)
-2. **Claudnt: A chatbot that refuses every request** (45 ⭐)
-3. **Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” ...** (1145 ⭐)
+1. **TypeScript's new Content Mapper API is a big deal** (186 ⭐)
+2. **Show HN: A web browser for going down rabbit holes** (39 ⭐)
+3. **The reconstructed Simula 1986 standard is now available** (81 ⭐)
 
 ### ⭐ TRENDING REPOS
-1. **affaan-m/ECC** (325190★)
-2. **react/react** (251539★)
-3. **DietrichGebert/ponytail** (216694★)
+1. **affaan-m/ECC** (325405★)
+2. **react/react** (251537★)
+3. **DietrichGebert/ponytail** (216910★)
 <!-- LIVE_DATA_END -->
