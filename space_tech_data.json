@@ -2,70 +2,70 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "49.07\u00b0N",
-    "longitude": "116.41\u00b0E",
-    "timestamp": "2026-12-20T20:53:59+00:00",
+    "latitude": "40.52\u00b0N",
+    "longitude": "0.02\u00b0W",
+    "timestamp": "2026-12-21T03:00:04+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "3FS: High Performance Distributed Filesystem",
-      "score": 164,
-      "url": "https://github.com/deepseek-ai/3fs",
-      "time": "2026-12-20T18:22:56"
+      "title": "Goodbye, Anthropic",
+      "score": 232,
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "time": "2026-12-20T23:50:36"
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "score": 112,
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "time": "2026-12-21T00:41:17"
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "score": 529,
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "time": "2026-12-20T19:52:05"
+    },
+    {
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "score": 67,
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "time": "2026-12-21T00:22:16"
     },
     {
       "title": "Mistral 5 Architecture Notes",
-      "score": 200,
+      "score": 365,
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
       "time": "2026-12-18T14:51:24"
-    },
-    {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "score": 184,
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "time": "2026-12-20T15:06:01"
-    },
-    {
-      "title": "A 17 year old macOS bug",
-      "score": 79,
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "time": "2026-12-20T18:11:16"
-    },
-    {
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "score": 47,
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "time": "2026-12-20T19:52:05"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 325682,
+      "stars": 325812,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251532,
+      "stars": 251533,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 217136,
+      "stars": 217264,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196762,
+      "stars": 196763,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
@@ -77,5 +77,5 @@
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-20T20:53:38.308177+00:00"
+  "last_updated": "2026-12-21T02:59:41.958157+00:00"
 }
