@@ -1,81 +1,75 @@
 {
   "spacex_launch": null,
   "nasa_apod": null,
-  "iss_position": {
-    "latitude": "40.52\u00b0N",
-    "longitude": "0.02\u00b0W",
-    "timestamp": "2026-12-21T03:00:04+00:00",
-    "velocity": "~27,600 km/h",
-    "altitude": "~408 km"
-  },
+  "iss_position": null,
   "tech_headlines": [
     {
-      "title": "Goodbye, Anthropic",
-      "score": 232,
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "time": "2026-12-20T23:50:36"
+      "title": "Working on Servo and improving the web platform for everyone",
+      "score": 208,
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "time": "2026-12-21T09:47:28"
     },
     {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "score": 112,
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "time": "2026-12-21T00:41:17"
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "score": 54,
+      "url": "https://actionmeshv2.rsabathier.com/",
+      "time": "2026-12-21T12:01:44"
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "score": 529,
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "time": "2026-12-20T19:52:05"
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "score": 22,
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "time": "2026-12-21T12:54:46"
     },
     {
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "score": 67,
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "time": "2026-12-21T00:22:16"
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "score": 628,
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "time": "2026-12-21T09:32:34"
     },
     {
-      "title": "Mistral 5 Architecture Notes",
-      "score": 365,
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "time": "2026-12-18T14:51:24"
+      "title": "Formal Methods Theater",
+      "score": 216,
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "time": "2026-12-18T14:58:17"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 325812,
+      "stars": 326049,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251533,
+      "stars": 251536,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 217264,
+      "stars": 217553,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196763,
+      "stars": 196762,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186721,
+      "stars": 186731,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-21T02:59:41.958157+00:00"
+  "last_updated": "2026-12-21T13:45:29.013223+00:00"
 }
