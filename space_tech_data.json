@@ -1,71 +1,65 @@
 {
   "spacex_launch": null,
   "nasa_apod": null,
-  "iss_position": {
-    "latitude": "51.61\u00b0N",
-    "longitude": "112.36\u00b0W",
-    "timestamp": "2026-12-22T13:08:39+00:00",
-    "velocity": "~27,600 km/h",
-    "altitude": "~408 km"
-  },
+  "iss_position": null,
   "tech_headlines": [
     {
-      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-      "score": 924,
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "time": "2026-12-22T06:05:14"
+      "title": "Starship Caught",
+      "score": 665,
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "time": "2026-12-22T19:46:26"
     },
     {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "score": 488,
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "time": "2026-12-22T09:36:14"
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "score": 214,
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "time": "2026-12-22T20:33:31"
     },
     {
-      "title": "\"I can't give you that tokenizer\"",
-      "score": 2354,
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "time": "2026-12-21T23:34:20"
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 1138,
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "time": "2026-12-22T15:58:09"
     },
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "score": 827,
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "time": "2026-12-22T02:18:16"
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "score": 237,
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "time": "2026-12-22T16:16:01"
     },
     {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "score": 43,
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "time": "2026-12-22T11:36:06"
+      "title": "New York governor vetoes threat to the open web",
+      "score": 172,
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "time": "2026-12-21T22:11:36"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 326606,
+      "stars": 326819,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251572,
+      "stars": 251594,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 218086,
+      "stars": 218307,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196788,
+      "stars": 196789,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
@@ -77,5 +71,5 @@
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-22T13:08:14.192561+00:00"
+  "last_updated": "2026-12-22T22:36:11.974785+00:00"
 }
