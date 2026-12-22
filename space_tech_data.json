@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "45.28\u00b0S",
-    "longitude": "128.17\u00b0W",
-    "timestamp": "2026-12-21T23:53:58+00:00",
+    "latitude": "43.67\u00b0S",
+    "longitude": "124.61\u00b0W",
+    "timestamp": "2026-12-22T04:45:51+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
+      "title": "\"I can't give you that tokenizer\"",
+      "score": 1268,
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "time": "2026-12-21T23:34:20"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "score": 279,
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "time": "2026-12-22T02:10:43"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "score": 216,
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "time": "2026-12-22T02:18:16"
+    },
+    {
+      "title": "Sitting Congress members have ties to Anthropic",
+      "score": 81,
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "time": "2026-12-22T03:33:41"
+    },
+    {
       "title": "Opus 5.6 and Sonnet 5.6",
-      "score": 873,
+      "score": 1074,
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "time": "2026-12-21T19:36:02"
-    },
-    {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "score": 453,
-      "url": "https://www.jonat.li/writing/share-your-traces",
-      "time": "2026-12-21T20:45:25"
-    },
-    {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "score": 159,
-      "url": "https://www.cgd.pt/",
-      "time": "2026-12-21T20:57:27"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "score": 273,
-      "url": "https://commontraces.org/",
-      "time": "2026-12-21T19:52:37"
-    },
-    {
-      "title": "Pi Roam",
-      "score": 639,
-      "url": "https://pi.dev/roam",
-      "time": "2026-12-21T17:05:56"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 326297,
+      "stars": 326400,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251553,
+      "stars": 251543,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 217778,
+      "stars": 217872,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196760,
+      "stars": 196768,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186729,
+      "stars": 186730,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-21T23:53:38.977934+00:00"
+  "last_updated": "2026-12-22T04:45:38.721771+00:00"
 }
