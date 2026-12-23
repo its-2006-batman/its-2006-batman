@@ -5,61 +5,61 @@
   "tech_headlines": [
     {
       "title": "Starship Caught",
-      "score": 665,
+      "score": 1170,
       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "time": "2026-12-22T19:46:26"
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "score": 214,
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "time": "2026-12-22T20:33:31"
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "score": 1138,
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "time": "2026-12-22T15:58:09"
-    },
-    {
       "title": "Tell HN: Upvote interesting stories on /newest",
-      "score": 237,
+      "score": 587,
       "url": "https://news.ycombinator.com/item?id=51008888",
       "time": "2026-12-22T16:16:01"
     },
     {
-      "title": "New York governor vetoes threat to the open web",
-      "score": 172,
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "time": "2026-12-21T22:11:36"
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 1364,
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "time": "2026-12-22T15:58:09"
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "score": 389,
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "time": "2026-12-22T20:33:31"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "score": 238,
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "time": "2026-12-23T00:28:03"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 326819,
+      "stars": 326968,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251594,
+      "stars": 251598,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 218307,
+      "stars": 218411,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196789,
+      "stars": 196788,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
@@ -71,5 +71,5 @@
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-22T22:36:11.974785+00:00"
+  "last_updated": "2026-12-23T03:56:18.930328+00:00"
 }
