@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "44.79\u00b0N",
-    "longitude": "160.09\u00b0W",
-    "timestamp": "2026-12-24T12:55:54+00:00",
+    "latitude": "51.60\u00b0N",
+    "longitude": "93.10\u00b0E",
+    "timestamp": "2026-12-24T22:18:32+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "score": 192,
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "time": "2026-12-24T11:35:41"
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "score": 301,
+      "url": "https://github.com/openai/codex/issues/70477",
+      "time": "2026-12-24T20:02:13"
     },
     {
-      "title": "Meta Glasses Banned in the Netherlands",
-      "score": 142,
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "time": "2026-12-24T11:45:46"
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "score": 682,
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "time": "2026-12-23T19:17:45"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "score": 193,
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "time": "2026-12-24T11:33:09"
+      "title": "Getting Started with Open Models",
+      "score": 384,
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "time": "2026-12-21T14:59:51"
     },
     {
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "score": 452,
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "time": "2026-12-24T06:01:58"
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "score": 356,
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "time": "2026-12-24T15:42:51"
     },
     {
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "score": 43,
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "time": "2026-12-24T11:07:04"
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "score": 98,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "time": "2026-12-24T19:48:05"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 327680,
+      "stars": 328046,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251519,
+      "stars": 251544,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 219122,
+      "stars": 219280,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196786,
+      "stars": 196791,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186741,
+      "stars": 186743,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-24T12:55:33.736068+00:00"
+  "last_updated": "2026-12-24T22:18:15.011621+00:00"
 }
