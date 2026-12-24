@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "51.12\u00b0S",
-    "longitude": "69.52\u00b0W",
-    "timestamp": "2026-12-23T22:23:31+00:00",
+    "latitude": "28.25\u00b0N",
+    "longitude": "79.09\u00b0E",
+    "timestamp": "2026-12-24T03:59:54+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "Shellvetica",
-      "score": 761,
-      "url": "https://eieio.games/shellvetica/",
-      "time": "2026-12-23T17:13:48"
-    },
-    {
       "title": "We are entering the software singularity",
-      "score": 105,
+      "score": 482,
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "time": "2026-12-22T00:22:44"
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "score": 270,
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "time": "2026-12-23T17:46:50"
+      "title": "Shellvetica",
+      "score": 977,
+      "url": "https://eieio.games/shellvetica/",
+      "time": "2026-12-23T17:13:48"
     },
     {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "score": 88,
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "time": "2026-12-23T20:02:11"
+      "title": "I Stand with ASML",
+      "score": 136,
+      "url": "https://lithowar.com/stand-with-asml/",
+      "time": "2026-12-23T23:10:10"
     },
     {
-      "title": "Paged Out Issue #10 [pdf]",
-      "score": 59,
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "time": "2026-12-23T20:57:30"
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "score": 299,
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "time": "2026-12-23T23:53:32"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "score": 124,
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "time": "2026-12-24T02:13:48"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 327458,
+      "stars": 327539,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251513,
+      "stars": 251493,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 218824,
+      "stars": 218932,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196786,
+      "stars": 196787,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186740,
+      "stars": 186738,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-23T22:23:18.888524+00:00"
+  "last_updated": "2026-12-24T03:59:38.067332+00:00"
 }
