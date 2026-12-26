@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "46.63\u00b0S",
-    "longitude": "26.19\u00b0E",
-    "timestamp": "2026-12-26T12:04:33+00:00",
+    "latitude": "25.02\u00b0S",
+    "longitude": "148.15\u00b0W",
+    "timestamp": "2026-12-26T21:11:41+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "score": 31,
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "time": "2026-12-26T10:26:18"
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "score": 540,
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "time": "2026-12-26T16:19:19"
     },
     {
-      "title": "Freenet 1.0",
-      "score": 1205,
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "time": "2026-12-25T18:01:56"
+      "title": "UK Pirate Radio \u2013 the archive of British pirate radio stations",
+      "score": 20,
+      "url": "https://ukpirateradio.co.uk/",
+      "time": "2026-12-26T20:44:20"
     },
     {
-      "title": "Happy Eyeballs v3 in Firefox",
-      "score": 79,
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "time": "2026-12-26T06:49:32"
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "score": 169,
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "time": "2026-12-26T00:31:37"
     },
     {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "score": 454,
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "time": "2026-12-25T19:53:20"
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "score": 937,
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "time": "2026-12-26T15:10:46"
     },
     {
-      "title": "End of an Era",
-      "score": 505,
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "time": "2026-12-25T21:29:57"
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "score": 95,
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "time": "2026-12-26T17:35:31"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 329294,
+      "stars": 329649,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251626,
+      "stars": 251649,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 219896,
+      "stars": 220064,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196796,
+      "stars": 196800,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186750,
+      "stars": 186751,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-26T12:04:13.156140+00:00"
+  "last_updated": "2026-12-26T21:11:21.363840+00:00"
 }
