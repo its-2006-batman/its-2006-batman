@@ -1,58 +1,64 @@
 {
   "spacex_launch": null,
   "nasa_apod": null,
-  "iss_position": null,
+  "iss_position": {
+    "latitude": "48.41\u00b0N",
+    "longitude": "32.99\u00b0E",
+    "timestamp": "2026-12-26T03:44:49+00:00",
+    "velocity": "~27,600 km/h",
+    "altitude": "~408 km"
+  },
   "tech_headlines": [
     {
       "title": "Freenet 1.0",
-      "score": 454,
+      "score": 820,
       "url": "https://freenet.org/about/news/freenet-1-0/",
       "time": "2026-12-25T18:01:56"
     },
     {
-      "title": "I Built a Ruby Compiler",
-      "score": 52,
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "time": "2026-12-25T20:05:39"
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "score": 221,
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "time": "2026-12-25T19:53:20"
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "score": 118,
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "time": "2026-12-25T23:17:07"
     },
     {
       "title": "Inference Cooperative",
-      "score": 232,
+      "score": 308,
       "url": "https://docs.inference.coop/",
       "time": "2026-12-25T15:49:54"
     },
     {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "score": 38,
-      "url": "https://github.com/daedlock/hyperbox",
-      "time": "2026-12-25T20:26:59"
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "score": 57,
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "time": "2026-12-25T18:32:19"
+      "title": "150 Years of the Telephone",
+      "score": 64,
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "time": "2026-12-25T22:34:07"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 328848,
+      "stars": 329022,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251595,
+      "stars": 251604,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 219692,
+      "stars": 219771,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
@@ -66,10 +72,10 @@
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186747,
+      "stars": 186748,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-25T22:16:30.133540+00:00"
+  "last_updated": "2026-12-26T03:44:29.408659+00:00"
 }
