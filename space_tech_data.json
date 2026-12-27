@@ -10,72 +10,72 @@
   },
   "tech_headlines": [
     {
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "score": 71,
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "score": 528,
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "time": "2026-12-27T15:02:38"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "score": 343,
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "time": "2026-12-27T16:51:00"
+    },
+    {
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "score": 297,
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "time": "2026-12-27T13:29:24"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
+      "score": 481,
       "url": "https://eprint.iacr.org/2026/3595",
       "time": "2026-12-27T11:10:56"
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "score": 81,
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "time": "2026-12-27T10:13:54"
-    },
-    {
-      "title": "Dav1d 1.6.0 Concorde",
-      "score": 158,
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "time": "2026-12-27T06:48:48"
-    },
-    {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 1072,
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "time": "2026-12-26T16:19:19"
-    },
-    {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "score": 369,
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "time": "2026-12-26T20:01:22"
+      "title": "Everything I know about arithmetic tensor geometry",
+      "score": 36,
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "time": "2026-12-25T02:05:02"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 330060,
+      "stars": 330376,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251666,
+      "stars": 251673,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 220295,
+      "stars": 220533,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196802,
+      "stars": 196806,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186750,
+      "stars": 186749,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-27T12:18:18.057379+00:00"
+  "last_updated": "2026-12-27T21:39:46.400029+00:00"
 }

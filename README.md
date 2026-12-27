@@ -418,7 +418,7 @@ END TRANSMISSION
 ║  📍 LONGITUDE: 166.30°W                                      ║
 ║  ⚡ VELOCITY:  ~27,600 km/h                                  ║
 ║  🌍 ALTITUDE:  ~408 km                                       ║
-║  ⏰ UPDATE: 2026-12-27 12:18 UTC                   ║
+║  ⏰ UPDATE: 2026-12-27 21:39 UTC                   ║
 ╚════════════════════════════════════════════════════════════════╝
 
 ╔════════════════════════════════════════════════════════════════╗
@@ -440,12 +440,12 @@ END TRANSMISSION
 ```
 
 ### 💻 TOP TECH HEADLINES
-1. **New Collision Attacks on SHA-512 (37- and 38-step practical ...** (71 ⭐)
-2. **Asahi Linux Progress Linux 7.4** (81 ⭐)
-3. **Dav1d 1.6.0 Concorde** (158 ⭐)
+1. **Pulling Up the Ladder, Locking Down the Future** (528 ⭐)
+2. **JSON Huang: an algorithm for parsing JSON on GPUs** (343 ⭐)
+3. **Nvidia's AI chips use 6–9% of world EUV capacity, up from 1%...** (297 ⭐)
 
 ### ⭐ TRENDING REPOS
-1. **affaan-m/ECC** (330060★)
-2. **react/react** (251666★)
-3. **DietrichGebert/ponytail** (220295★)
+1. **affaan-m/ECC** (330376★)
+2. **react/react** (251673★)
+3. **DietrichGebert/ponytail** (220533★)
 <!-- LIVE_DATA_END -->
