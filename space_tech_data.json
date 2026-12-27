@@ -1,64 +1,58 @@
 {
   "spacex_launch": null,
   "nasa_apod": null,
-  "iss_position": {
-    "latitude": "25.02\u00b0S",
-    "longitude": "148.15\u00b0W",
-    "timestamp": "2026-12-26T21:11:41+00:00",
-    "velocity": "~27,600 km/h",
-    "altitude": "~408 km"
-  },
+  "iss_position": null,
   "tech_headlines": [
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 540,
+      "score": 826,
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "time": "2026-12-26T16:19:19"
     },
     {
-      "title": "UK Pirate Radio \u2013 the archive of British pirate radio stations",
-      "score": 20,
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "score": 132,
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "time": "2026-12-26T21:18:28"
+    },
+    {
+      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+      "score": 139,
       "url": "https://ukpirateradio.co.uk/",
       "time": "2026-12-26T20:44:20"
     },
     {
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "score": 169,
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "time": "2026-12-26T00:31:37"
-    },
-    {
       "title": "Tell HN: Everyone is building something and no one is using anything",
-      "score": 937,
+      "score": 1395,
       "url": "https://news.ycombinator.com/item?id=51061881",
       "time": "2026-12-26T15:10:46"
     },
     {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "score": 95,
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "time": "2026-12-26T17:35:31"
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "score": 271,
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "time": "2026-12-26T00:31:37"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 329649,
+      "stars": 329811,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251649,
+      "stars": 251657,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 220064,
+      "stars": 220127,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
@@ -77,5 +71,5 @@
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-26T21:11:21.363840+00:00"
+  "last_updated": "2026-12-27T03:17:19.410302+00:00"
 }
