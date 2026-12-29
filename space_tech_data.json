@@ -1,81 +1,75 @@
 {
   "spacex_launch": null,
   "nasa_apod": null,
-  "iss_position": {
-    "latitude": "42.04\u00b0S",
-    "longitude": "42.10\u00b0W",
-    "timestamp": "2026-12-28T15:01:31+00:00",
-    "velocity": "~27,600 km/h",
-    "altitude": "~408 km"
-  },
+  "iss_position": null,
   "tech_headlines": [
     {
-      "title": "OpenSSH 10.7 Released",
+      "title": "Time to DeClaude",
+      "score": 1141,
+      "url": "https://de-claude.net/",
+      "time": "2026-12-28T20:36:07"
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "score": 581,
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "time": "2026-12-28T20:16:25"
+    },
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "score": 649,
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "time": "2026-12-28T20:36:56"
+    },
+    {
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
       "score": 142,
-      "url": "https://www.openssh.org/releasenotes.html",
-      "time": "2026-12-28T13:41:43"
+      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "time": "2026-12-28T22:35:04"
     },
     {
-      "title": "SomebodyGPT \u2013 Humans Replace AI",
-      "score": 147,
-      "url": "https://somebodygpt.com/",
-      "time": "2026-12-28T12:39:41"
-    },
-    {
-      "title": "I'm Exhausted",
-      "score": 1500,
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "time": "2026-12-28T07:38:47"
-    },
-    {
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "score": 55,
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "time": "2026-12-28T13:07:00"
-    },
-    {
-      "title": "Writing Leads to Thinking",
-      "score": 601,
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "time": "2026-12-28T02:59:06"
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "score": 382,
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "time": "2026-12-28T20:39:57"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 330798,
+      "stars": 331086,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251678,
+      "stars": 251681,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 220936,
+      "stars": 221208,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196802,
+      "stars": 196801,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186744,
+      "stars": 186742,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-28T15:01:11.660000+00:00"
+  "last_updated": "2026-12-29T01:20:44.982924+00:00"
 }
