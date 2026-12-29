@@ -1,75 +1,81 @@
 {
   "spacex_launch": null,
   "nasa_apod": null,
-  "iss_position": null,
+  "iss_position": {
+    "latitude": "38.34\u00b0S",
+    "longitude": "41.88\u00b0W",
+    "timestamp": "2026-12-29T14:10:30+00:00",
+    "velocity": "~27,600 km/h",
+    "altitude": "~408 km"
+  },
   "tech_headlines": [
     {
-      "title": "Time to DeClaude",
-      "score": 1141,
-      "url": "https://de-claude.net/",
-      "time": "2026-12-28T20:36:07"
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "score": 281,
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "time": "2026-12-29T11:37:46"
     },
     {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "score": 581,
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "time": "2026-12-28T20:16:25"
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "score": 123,
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "time": "2026-12-29T10:54:19"
     },
     {
-      "title": "Check if Claude's trojan ran on your device",
-      "score": 649,
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "time": "2026-12-28T20:36:56"
+      "title": "Removing a fraud prevention test from Claude",
+      "score": 883,
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "time": "2026-12-29T01:18:53"
     },
     {
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "score": 142,
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
-      "time": "2026-12-28T22:35:04"
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "score": 49,
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "time": "2026-12-26T17:03:18"
     },
     {
-      "title": "Fraude \u2013 Anthropic Wall of Shame",
-      "score": 382,
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "time": "2026-12-28T20:39:57"
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "score": 223,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "time": "2026-12-29T11:12:53"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 331086,
+      "stars": 331463,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251681,
+      "stars": 251694,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 221208,
+      "stars": 221610,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196801,
+      "stars": 196797,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186742,
+      "stars": 186745,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-29T01:20:44.982924+00:00"
+  "last_updated": "2026-12-29T14:10:05.656098+00:00"
 }
