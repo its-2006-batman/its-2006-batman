@@ -414,11 +414,11 @@ END TRANSMISSION
 ╔════════════════════════════════════════════════════════════════╗
 ║  🛰️  ISS TRACKING - REAL-TIME POSITION                        ║
 ╠════════════════════════════════════════════════════════════════╣
-║  📍 LATITUDE:  38.34°S                                       ║
-║  📍 LONGITUDE: 41.88°W                                       ║
+║  📍 LATITUDE:  46.58°N                                       ║
+║  📍 LONGITUDE: 88.98°E                                       ║
 ║  ⚡ VELOCITY:  ~27,600 km/h                                  ║
 ║  🌍 ALTITUDE:  ~408 km                                       ║
-║  ⏰ UPDATE: 2026-12-29 14:10 UTC                   ║
+║  ⏰ UPDATE: 2026-12-29 22:55 UTC                   ║
 ╚════════════════════════════════════════════════════════════════╝
 
 ╔════════════════════════════════════════════════════════════════╗
@@ -440,12 +440,12 @@ END TRANSMISSION
 ```
 
 ### 💻 TOP TECH HEADLINES
-1. **Sony updates PlayStation privacy policy with AI rules users ...** (281 ⭐)
-2. **Those times the US military tried to shoot down the planet V...** (123 ⭐)
-3. **Removing a fraud prevention test from Claude** (883 ⭐)
+1. **A 26-year-old glibc bug that gives you root without a passwo...** (451 ⭐)
+2. **Ask HN: Best short but information dense books?** (136 ⭐)
+3. **Unauthorized exfiltration from a testing environment** (1416 ⭐)
 
 ### ⭐ TRENDING REPOS
-1. **affaan-m/ECC** (331463★)
+1. **affaan-m/ECC** (331704★)
 2. **react/react** (251694★)
-3. **DietrichGebert/ponytail** (221610★)
+3. **DietrichGebert/ponytail** (221841★)
 <!-- LIVE_DATA_END -->
