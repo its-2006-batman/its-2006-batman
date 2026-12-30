@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "30.03\u00b0S",
-    "longitude": "95.36\u00b0E",
-    "timestamp": "2026-12-30T04:01:36+00:00",
+    "latitude": "36.92\u00b0S",
+    "longitude": "37.40\u00b0W",
+    "timestamp": "2026-12-30T13:20:30+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "score": 479,
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "time": "2026-12-28T16:44:20"
+    },
+    {
       "title": "A 26-year-old glibc bug that gives you root without a password",
-      "score": 851,
+      "score": 1210,
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "time": "2026-12-29T20:01:30"
     },
     {
-      "title": "Ask HN: Best short but information dense books?",
-      "score": 376,
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "time": "2026-12-29T20:50:58"
+      "title": "Why is it so hard to buy things that work? (2022)",
+      "score": 48,
+      "url": "https://danluu.com/nothing-works/",
+      "time": "2026-12-29T11:16:11"
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "score": 181,
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "time": "2026-12-29T23:33:38"
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "score": 101,
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "time": "2026-12-30T10:37:45"
     },
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "score": 1573,
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "time": "2026-12-29T14:16:35"
-    },
-    {
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "score": 212,
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "time": "2026-12-29T17:06:32"
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "score": 103,
+      "url": "https://arxiv.org/abs/2612.42643",
+      "time": "2026-12-30T07:55:12"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 331811,
+      "stars": 331987,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251701,
+      "stars": 251723,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 222013,
+      "stars": 222323,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196790,
+      "stars": 196784,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186747,
+      "stars": 186746,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-30T04:01:23.889339+00:00"
+  "last_updated": "2026-12-30T13:20:19.531056+00:00"
 }
