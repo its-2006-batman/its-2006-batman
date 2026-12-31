@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "51.18\u00b0N",
-    "longitude": "20.79\u00b0W",
-    "timestamp": "2026-12-31T04:13:09+00:00",
+    "latitude": "36.62\u00b0N",
+    "longitude": "120.46\u00b0W",
+    "timestamp": "2026-12-31T13:38:11+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
-      "title": "NIST \u2013 Cryptographic Algorithm Transitions",
-      "score": 402,
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "time": "2026-12-30T22:47:32"
+      "title": "Claude Sift Beacon Evidence",
+      "score": 643,
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "time": "2026-12-31T08:50:46"
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "score": 1000,
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "time": "2026-12-30T16:50:14"
+      "title": "Tell HN: Happy New Year",
+      "score": 266,
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "time": "2026-12-31T10:11:24"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "score": 836,
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "time": "2026-12-30T16:38:29"
+      "title": "Performance Prompts",
+      "score": 38,
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "time": "2026-12-31T12:15:39"
     },
     {
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "score": 237,
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "time": "2026-12-30T16:38:42"
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "score": 118,
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "time": "2026-12-31T07:49:12"
     },
     {
-      "title": "Computer, Please",
-      "score": 59,
-      "url": "https://computerplease.dev/",
-      "time": "2026-12-31T01:19:32"
+      "title": "ARTEX attacks and how to stop them",
+      "score": 67,
+      "url": "https://stopartex.com/ttps",
+      "time": "2026-12-31T09:42:04"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 332321,
+      "stars": 332499,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251743,
+      "stars": 251752,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 222774,
+      "stars": 223023,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196782,
+      "stars": 196787,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186744,
+      "stars": 186755,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-31T04:12:49.613006+00:00"
+  "last_updated": "2026-12-31T13:37:57.859224+00:00"
 }
