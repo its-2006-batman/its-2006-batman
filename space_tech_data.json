@@ -2,80 +2,80 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "36.62\u00b0N",
-    "longitude": "120.46\u00b0W",
-    "timestamp": "2026-12-31T13:38:11+00:00",
+    "latitude": "31.97\u00b0N",
+    "longitude": "104.17\u00b0E",
+    "timestamp": "2026-12-31T22:56:14+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "score": 389,
+      "url": "https://river.ai/river-1-base",
+      "time": "2026-12-31T18:35:42"
+    },
+    {
       "title": "Claude Sift Beacon Evidence",
-      "score": 643,
+      "score": 530,
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "time": "2026-12-31T08:50:46"
+      "time": "2026-12-31T16:22:24"
     },
     {
-      "title": "Tell HN: Happy New Year",
-      "score": 266,
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "time": "2026-12-31T10:11:24"
+      "title": "Open Problems in History",
+      "score": 18,
+      "url": "https://historyproblems.com/about",
+      "time": "2026-12-31T22:28:34"
     },
     {
-      "title": "Performance Prompts",
-      "score": 38,
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "time": "2026-12-31T12:15:39"
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "score": 31,
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "time": "2026-12-31T22:05:10"
     },
     {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "score": 118,
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "time": "2026-12-31T07:49:12"
-    },
-    {
-      "title": "ARTEX attacks and how to stop them",
-      "score": 67,
-      "url": "https://stopartex.com/ttps",
-      "time": "2026-12-31T09:42:04"
+      "title": "Grok 5",
+      "score": 447,
+      "url": "https://spacexsi.com/news/grok-5",
+      "time": "2026-12-31T20:43:39"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 332499,
+      "stars": 332690,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251752,
+      "stars": 251777,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 223023,
+      "stars": 223211,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "\ud83d\udcdd Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196787,
+      "stars": 196784,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms"
     },
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: \u6280\u672f\u9762\u8bd5\u5fc5\u5907\u57fa\u7840\u77e5\u8bc6\u3001Leetcode\u3001\u8ba1\u7b97\u673a\u64cd\u4f5c\u7cfb\u7edf\u3001\u8ba1\u7b97\u673a\u7f51\u7edc\u3001\u7cfb\u7edf\u8bbe\u8ba1",
-      "stars": 186755,
+      "stars": 186757,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-31T13:37:57.859224+00:00"
+  "last_updated": "2026-12-31T22:55:53.685330+00:00"
 }
