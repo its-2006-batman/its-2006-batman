@@ -2,63 +2,63 @@
   "spacex_launch": null,
   "nasa_apod": null,
   "iss_position": {
-    "latitude": "31.97\u00b0N",
-    "longitude": "104.17\u00b0E",
-    "timestamp": "2026-12-31T22:56:14+00:00",
+    "latitude": "0.69\u00b0S",
+    "longitude": "131.94\u00b0W",
+    "timestamp": "2027-01-01T04:31:26+00:00",
     "velocity": "~27,600 km/h",
     "altitude": "~408 km"
   },
   "tech_headlines": [
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "score": 389,
+      "score": 682,
       "url": "https://river.ai/river-1-base",
       "time": "2026-12-31T18:35:42"
     },
     {
       "title": "Claude Sift Beacon Evidence",
-      "score": 530,
+      "score": 744,
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "time": "2026-12-31T16:22:24"
     },
     {
       "title": "Open Problems in History",
-      "score": 18,
+      "score": 114,
       "url": "https://historyproblems.com/about",
       "time": "2026-12-31T22:28:34"
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "score": 31,
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "time": "2026-12-31T22:05:10"
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "score": 387,
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "time": "2026-12-31T22:33:02"
     },
     {
-      "title": "Grok 5",
-      "score": 447,
-      "url": "https://spacexsi.com/news/grok-5",
-      "time": "2026-12-31T20:43:39"
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "score": 68,
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "time": "2027-01-01T00:33:49"
     }
   ],
   "github_trending": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
-      "stars": 332690,
+      "stars": 332770,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 251777,
+      "stars": 251794,
       "language": "JavaScript",
       "url": "https://github.com/react/react"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 223211,
+      "stars": 223304,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
@@ -77,5 +77,5 @@
       "url": "https://github.com/CyC2018/CS-Notes"
     }
   ],
-  "last_updated": "2026-12-31T22:55:53.685330+00:00"
+  "last_updated": "2027-01-01T04:31:15.981594+00:00"
 }
